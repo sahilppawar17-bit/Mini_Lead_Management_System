@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Custom classes */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Activity Log Timeline Custom Connectors */
+.timeline-container {
+  position: relative;
+}
